@@ -1,0 +1,26 @@
+/* src/components/Welcome.css */
+
+.container {
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: #777;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.container button:first-of-type {
+  background-color: #6a0dad; /* A vibrant purple */
+  color: #fff;
+}
+
+.container button:last-of-type {
+  background-color: #ede7f6; /* A lighter purple */
+  color: #6a0dad;
+}

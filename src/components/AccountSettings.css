@@ -1,0 +1,33 @@
+/* src/components/AccountSettings.css */
+
+.container h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-right: 15px;
+  border: 2px solid #6a0dad;
+}
+
+.profile-card h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.profile-card p {
+  color: #777;
+  font-size: 14px;
+  margin: 0;
+}

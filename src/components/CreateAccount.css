@@ -1,0 +1,42 @@
+/* src/components/CreateAccount.css */
+
+.container h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.container input[type="text"],
+.container input[type="email"],
+.container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #6a0dad; /* Purple border */
+  box-sizing: border-box;
+}
+
+.radio-group {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.radio-group span {
+  font-weight: bold;
+  color: #555;
+  margin-right: 15px;
+}
+
+.radio-group label {
+  margin-right: 15px;
+}
+
+.container button {
+  background-color: #6a0dad;
+  color: #fff;
+}
